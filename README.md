@@ -1,6 +1,6 @@
 # Hi there, I'm Mashudu Makhavhu 
 
-**Computer Science Graduate | Full-Stack Java Developer | Aspiring Software developer**
+**Computer Science Graduate | Full-Stack Java Developer | Software developer**
 
 I build reliable, scalable full-stack applications with a focus on clean Java architecture, robust backend systems, and responsive user experiences. 
 
@@ -9,17 +9,12 @@ I build reliable, scalable full-stack applications with a focus on clean Java ar
 ### Technical Stack
 
 * **Languages:** Java, c++ ,JavaScript, SQL, HTML5, CSS3
-* **Backend:** Spring Boot, RESTful APIs, Spring Security
+* **Backend:** Spring Boot, RESTful APIs, Spring Security, java
 * **Frontend:** HTML/CSS, JavaScript Frameworks
 * **Databases:** MySQL, PostgreSQL
 * **Tools & DevOps:** Git, GitHub, Maven, Postman
 
----
 
-### Featured Project
-
- **[Student Attendance Management System](https://github.com/MashuduMakhavhu)**  
-A full-stack application designed to automate, manage, and report student attendance using Java, Spring Boot, and relational databases.
 
 ---
 
