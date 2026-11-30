@@ -1,4 +1,4 @@
-# Hi there, I'm Mashudu Makhavhu 
+# Hi there, I'm Mashudu Makhavhu 🇿🇦
 
 **Computer Science Graduate | Full-Stack Java Developer | Software developer**
 
